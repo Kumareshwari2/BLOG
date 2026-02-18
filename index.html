@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Kumareshwari Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Kumareshwari's BLOG</a>
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link text-white" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Add spacing because navbar is fixed -->
+    <div style="margin-top: 80px;"></div>
+
+    <!-- ================= HOME SECTION ================= -->
+    <section id="home" class="container mt-4">
+        <div class="row">
+
+            <div class="col-md-3 p-3 bg-light">
+                <h5>Technical Skills</h5>
+                <ul>
+                    <li>Python</li>
+                    <li>Machine Learning</li>
+                    <li>Deep Learning</li>
+                    <li>Transformers</li>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>Javascript</li>
+                </ul>
+            </div>
+
+            <div class="col-md-6 p-3">
+                <h2>Welcome to My AI Portfolio</h2>
+                <p>
+                    I am Kumareshwari K, Currently working on strengthening my practical implementation skills and
+                    building real-world projects in AI and
+                    web development.
+                </p>
+                <p>
+                    As a learner, I am continuously enhancing my practical knowledge through real-world projects in AI
+                    and web development.
+                    I am deeply interested in Artificial Intelligence, data-driven technologies, and building impactful
+                    solutions.
+                </p>
+                <button class="btn btn-primary">View Projects</button>
+            </div>
+
+            <div class="col-md-3 p-3 bg-light">
+                <h5>Education</h5>
+                <p>M.Sc Artificial Intelligence (2024–2026)</p>
+                <p>B.Sc Computer Science (2020–2023)</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section id="about" class="container mt-5">
+        <div class="row">
+
+            <div class="col-md-3 p-3 bg-light">
+                <h5>Core Skills</h5>
+                <ul>
+                    <li>Supervised Learning</li>
+                    <li>Unsupervised Learning</li>
+                    <li>Model Evaluation</li>
+                    <li>Optimization</li>
+                    <li>Data structure and Algorithms</li>
+                    <li>Git and </li>
+                </ul>
+            </div>
+
+            <div class="col-md-6 p-3">
+                <h2>About Me</h2>
+                <p>
+                    A motivated student with a multi-domain technical foundation in programming, web development, and
+                    artificial intelligence, currently focused on strengthening core concepts and long-term skill
+                    development.
+                </p>
+                <p>
+                    I work with frameworks such as PyTorch, TensorFlow, and Hugging Face,
+                    and I focus on building efficient and interpretable AI models.
+                </p>
+            </div>
+
+            <div class="col-md-3 p-3 bg-light">
+                <h5>Tools & Platforms</h5>
+                <ul>
+                    <li>Jupyter Notebook</li>
+                    <li>Google Colab</li>
+                    <li>Kaggle</li>
+                    <li>VS Code</li>
+
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="container mt-5">
+        <div class="row">
+
+            <div class="col-md-3 p-3 bg-light">
+                <h5>Contact Info</h5>
+                <p>Email: kumareshwari.3011@gmail.com</p>
+                <p>Phone: 9360466808</p>
+                <p>Salem, India</p>
+            </div>
+
+            <div class="col-md-6 p-3">
+                <h2>Get in Touch</h2>
+
+                <div id="successAlert" class="alert alert-success d-none">
+                    Message sent successfully!
+                </div>
+
+                <form>
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" rows="4" required></textarea>
+                    </div>
+
+                    <button type="button" class="btn btn-primary" onclick="showAlert()">Send</button>
+                </form>
+            </div>
+
+            <div class="col-md-3 p-3 bg-light">
+                <h5>Project Highlight</h5>
+                <p>
+                    Quantum-Inspired Transformer for Real-Time Video Generation (2025)
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+        <p>© 2026 Kumareshwari K | AI & ML Portfolio</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        function showAlert() {
+            document.getElementById("successAlert").classList.remove("d-none");
+        }
+
+    </script>
+
+</body>
+
+</html>
